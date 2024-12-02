@@ -1,1 +1,0 @@
-{{game|title=Half-Life|date=2004-06-01|genre=FPS|mode=Single-Player}}
