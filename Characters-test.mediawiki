@@ -1,12 +1,8 @@
-{| class="wikitable"
-! colspan="2" style="text-align: center;" | {{{title}}}
-|-
-| date
-| {{{date}}}
-|-
-| genre
-| {{{genre}}}
-|-
-| mode
-| {{{mode}}}
-|}
+{{Infobox
+|title = An amazing Infobox
+|header1 = It works!
+|label2 = Configured by
+|data2 = trog
+|label3 = Web
+|data3 = [https://trog.qgl.org trog.qgl.org]
+}}
