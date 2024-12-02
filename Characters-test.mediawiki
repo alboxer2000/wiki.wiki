@@ -1,0 +1,12 @@
+{| class="wikitable"
+! colspan="2" style="text-align: center;" | {{{title}}}
+|-
+| date
+| {{{date}}}
+|-
+| genre
+| {{{genre}}}
+|-
+| mode
+| {{{mode}}}
+|}
