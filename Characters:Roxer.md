@@ -1,6 +1,8 @@
-| Roxer |
+| **Roxer** |
 | :--------: |
 | **First appearance:** [bad piggies](https://scratch.mit.edu/projects/900790115/) (2023)|
+| **Latest appearance:** [voice reveal!!!](https://scratch.mit.edu/projects/1192406062/) |
+
 
 Roxer is the alboxer2000 mascot which has been used since 2023.
 # Names
