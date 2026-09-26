@@ -6,4 +6,4 @@
 
 Roxer is the alboxer2000 mascot which has been used since 2023.
 # Names
-He can also be known as Ross, since in early projects he was called like that, but now, in an announcement project, it said that he's called Roxer.
+He can also be known as Ross, since in early projects he was called like that, or also pig remade, since that was his sprite's name, but now, in an announcement project, it said that he's called Roxer.
